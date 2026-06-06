@@ -1,0 +1,15 @@
+[project]
+name = "budget-tracker"
+version = "0.1.0"
+description = "Personal finance dashboard built with Streamlit"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.39.0",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.0",
+    "plotly>=5.24.0",
+    "xlsxwriter>=3.2.0",
+]
+
+[dependency-groups]
+dev = []
